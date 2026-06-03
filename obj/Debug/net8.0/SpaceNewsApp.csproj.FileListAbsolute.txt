@@ -1,0 +1,14 @@
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\bin\Debug\net8.0\SpaceNewsApp.exe
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\bin\Debug\net8.0\SpaceNewsApp.deps.json
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\bin\Debug\net8.0\SpaceNewsApp.runtimeconfig.json
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\bin\Debug\net8.0\SpaceNewsApp.dll
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\bin\Debug\net8.0\SpaceNewsApp.pdb
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\SpaceNewsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\SpaceNewsApp.AssemblyInfoInputs.cache
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\SpaceNewsApp.AssemblyInfo.cs
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\SpaceNewsApp.csproj.CoreCompileInputs.cache
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\SpaceNewsApp.dll
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\refint\SpaceNewsApp.dll
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\SpaceNewsApp.pdb
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\SpaceNewsApp.genruntimeconfig.cache
+C:\dev\PractingCode\SpaceApp\SpaceNewsApp\obj\Debug\net8.0\ref\SpaceNewsApp.dll
